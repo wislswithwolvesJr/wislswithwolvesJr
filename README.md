@@ -1,7 +1,8 @@
 I code in 
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img width="328" height="127" alt="image" src="https://github.com/user-attachments/assets/8cf42211-837a-437c-b667-625b5c32cfc8" />
+<img width="146" height="127" alt="image" src="https://github.com/user-attachments/assets/6f84c761-6598-43b9-9192-00a5b9c4c5ae" />
+<img width="261" height="127" alt="image" src="https://github.com/user-attachments/assets/53a1635b-df40-41e0-9737-198141adf8be" />
+
 
 Its pretty cool
